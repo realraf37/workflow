@@ -8,12 +8,12 @@ jobs:
     steps:
     - uses: actions/checkout@v2
     
-    - name: git setup
-      run: |
+    #- name: git setup
+   #   run: |
        #apk add --no-cache git bash
        #bash ./linux.sh
        #git clone https://github.com/RahifM/scripts && bash sc*/misc*
 
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v4
     - name: Setup tmate session
       uses: mxschmitt/action-tmate@v3
